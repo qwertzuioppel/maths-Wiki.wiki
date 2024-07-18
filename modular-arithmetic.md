@@ -12,3 +12,5 @@ for $m \geq 1$
 * transitivity: $a \equiv b \land b \equiv c \implies a \equiv c$
 
 for more information, you may visit the wikipedia page on [modular arithmetic](https://en.wikipedia.org/wiki/Modular_arithmetic)
+***
+Usually, modular arithmetic only uses integers, more specifically non-negative integers. I like to ignore the rules and do my own stuff and come across interesting things along the way. For instance, in modular arithmetic [mod 2](https://github.com/qwertzuioppel/maths-Wiki/wiki/modular-arithmetic-(mod-2)) there are no fractions, while in mod 4 there exist fractions like $1 \over 2$
