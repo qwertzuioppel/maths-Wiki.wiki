@@ -157,7 +157,7 @@ this leaves the transcendental numbers. there is an uncountable number of transc
 
 $$\pi = 4 \cdot \lim_{k \to \infty}{\sum_{n=0}^{k}{(-1)^n \over {2n+1}}}$$
 
-$4$ is already congruent to $0$ and thus the whole left side collapses to $0$ $mod 1$. but even if it didn't, for any finite step in the limit expression, the result is congruent to 0. thus, according to how limits work, any computable transcendental number $a \in \mathbb{K}$ is congruent to $0$ $\mod 1$. if we define $a \not\equiv 0 (\mod 1)$ then we cannot compute $a$.
+$4$ is already congruent to $0$ and thus the whole left side collapses to $0$ $\mod 1$. but even if it didn't, for any finite step in the limit expression, the result is congruent to 0. thus, according to how limits work, any computable transcendental number $a \in \mathbb{K}$ is congruent to $0$ $\mod 1$. if we define $a \not\equiv 0 (\mod 1)$ then we cannot compute $a$.
 
 </details>
 
