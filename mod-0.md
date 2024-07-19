@@ -6,7 +6,11 @@ The mathematical modulo operation is usually defined as $a \mod b = c$ where c i
 
 Luckily, there's a second definition of the modulo operation. $a \mod b = c \iff \exists (k \in \mathbb{N}) kb + c = a$. This gets rid of the division part. If you plug in $0$ for $b$, you get the rather boring result of $a \mod 0 = c \iff a = c$. This means $a \equiv b \pmod 0 \iff a = b$. Well I take it back, that's actually pretty interesting. Equality is just congruence $\pmod 0$
 
-Now let's take a look at the first definition of the modulo operation again. Let's define division first.
+<details>
+
+<summary>Tackling the first definition</summary>
+
+Let's take a look at the first definition of the modulo operation again. Let's define division first.
 
 $${a \over b} = c$$
 
@@ -41,6 +45,8 @@ $$a - k = 0$$
 $$a = k$$
 
 This leaves ambiguity for $c$, as any (finite) number satisfies the equation. But $k$, the remainder, is well defined. 
+
+</details>
 
 <details>
 
