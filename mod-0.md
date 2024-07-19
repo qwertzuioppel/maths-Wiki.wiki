@@ -1,6 +1,8 @@
 This page is dedicated to [modular arithmetic](https://github.com/qwertzuioppel/maths-Wiki/wiki/Modular-arithmetic) $\pmod 0$. This system has some interesting properties.
 
-The cardinality $|\mathbb{R} \mod 1| = 2^{\aleph_0}$, which could be $\aleph_1$ but we don't know. What we do know is that we can't actually prove or disprove it. Here's a wikipedia page about the so-called [continuum hypothesis](https://en.wikipedia.org/wiki/Continuum_hypothesis)
+The cardinality $|\mathbb{R} \mod 0| = 2^{\aleph_0}$, which could be $\aleph_1$ but we don't know. What we do know is that we can't actually prove or disprove it. Here's a wikipedia page about the so-called [continuum hypothesis](https://en.wikipedia.org/wiki/Continuum_hypothesis)
+
+Actually, $\mathbb{R} \mod 0$ **is** $\mathbb{R}$
 
 The mathematical modulo operation is usually defined as $a \mod b = c$ where c is the remainder when you divide $a \over b$. Modular arithmetic is just using that modulo operation on both sides using the same modulus $b$. So $a \equiv c \pmod b$. If we just plug in 0 however, we divide by 0.
 
