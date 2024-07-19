@@ -121,6 +121,7 @@ Thus the same argument as in $\pmod 1$ can be made: $a \not\in \mathbb{Z} \mod m
 
 pages on specific moduli:
 
+* [mod 0](https://github.com/qwertzuioppel/maths-Wiki/wiki/mod-0)
 * [mod 1](https://github.com/qwertzuioppel/maths-Wiki/wiki/mod-1)
 * [mod 2](https://github.com/qwertzuioppel/maths-Wiki/wiki/mod-2)
 
