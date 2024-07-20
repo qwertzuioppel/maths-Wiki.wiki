@@ -153,7 +153,7 @@ This means, any $x \in \mathbb{Q}$ is congruent to $0$ $\pmod 1$
 
 Exponents using any rational numbers are congruent to $0^0$ and are thus $0$. This includes radicals, and thus any algebraic $x \in \mathbb{A}$ is congruent to $0$ $\pmod 1$.
 
-This leaves the transcendental numbers. There is an uncountable number of transcendentals, but only some of them can be defined using some limit, in particular the so-called computable numbers $\mathbb{K}$. The transcendental number $\pi$ for instance can be defined using a sum:
+This leaves the transcendental numbers. There is an uncountable number of transcendentals, but only some of them can be defined using some limit, in particular the so-called [computable numbers](https://github.com/qwertzuioppel/maths-Wiki/wiki/Computable-Numbers) $\mathbb{K}$. The transcendental number $\pi$ for instance can be defined using a sum:
 
 $$\pi = 4 \cdot \lim_{k \to \infty}{\sum_{n=0}^{k}{(-1)^n \over {2n+1}}}$$
 
@@ -166,6 +166,7 @@ $4$ is already congruent to $0$ $ \pmod 1$ and thus the whole left side collapse
 <summary>See also</summary>
 
 * [Modular arithmetic](https://github.com/qwertzuioppel/maths-Wiki/wiki/Modular-arithmetic)
+* [Computable numbers](https://github.com/qwertzuioppel/maths-Wiki/wiki/Computable-Numbers)
 
 </details>
 
