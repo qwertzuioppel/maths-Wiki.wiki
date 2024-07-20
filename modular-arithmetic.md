@@ -97,7 +97,7 @@ Using this way of thinking allows setting anything equal to any other thing, whi
 First, let's look at $\pmod 1$.
 
 For any algebraic $x$, $x \equiv 0 \pmod 1$ holds.
-This leaves the transcendental numbers. There is an uncountable number of transcendentals, but only some of them can be defined using some limit, in particular the so-called computable numbers $\mathbb{K}$. The transcendental number $\pi$ for instance can be defined using a sum:
+This leaves the transcendental numbers. There is an uncountable number of transcendentals, but only some of them can be defined using some limit, in particular the so-called [computable](https://github.com/qwertzuioppel/maths-Wiki/wiki/Computable-Numbers) numbers $\mathbb{K}$. The transcendental number $\pi$ for instance can be defined using a sum:
 
 $$\pi = 4 \cdot \lim_{k \to \infty}{\sum_{n=0}^{k}{(-1)^n \over {2n+1}}}$$
 
@@ -124,6 +124,10 @@ pages on specific moduli:
 * [mod 0](https://github.com/qwertzuioppel/maths-Wiki/wiki/mod-0)
 * [mod 1](https://github.com/qwertzuioppel/maths-Wiki/wiki/mod-1)
 * [mod 2](https://github.com/qwertzuioppel/maths-Wiki/wiki/mod-2)
+
+other:
+
+* [computable numbers](https://github.com/qwertzuioppel/maths-Wiki/wiki/Computable-Numbers)
 
 </details>
 
