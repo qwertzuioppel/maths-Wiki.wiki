@@ -67,7 +67,7 @@ $0^0$ is ambiguous, since it is an indeterminate form.
 <details>
 <summary>Existence of other numbers in mod 2</summary>
 
-In $\pmod 2$, there are indeterminate forms, which in the context of modular arithmetic can result in the modulo reducing to $1$. A Number like $e$, which is computable, does not exist in $\pmod 2$. $e$ can be reached through
+In $\pmod 2$, there are indeterminate forms, which in the context of modular arithmetic can result in the modulo reducing to $1$. A Number like $e$, which is [computable](https://github.com/qwertzuioppel/maths-Wiki/wiki/Computable-Numbers), does not exist in $\pmod 2$. $e$ can be reached through
 
 $$e = \lim_{k \to \infty}{\sum_{n = 0}^{k}{1 \over n!}}$$
 
@@ -83,6 +83,7 @@ Thus the same argument as in $\pmod 1$ can be made: $a \not\in \lbrace 0, 1 \rbr
 
 * [Modular arithmetic](https://github.com/qwertzuioppel/maths-Wiki/wiki/Modular-arithmetic)
 * [Mod 1](https://github.com/qwertzuioppel/maths-Wiki/wiki/mod-1)
+* [Computable numbers](https://github.com/qwertzuioppel/maths-Wiki/wiki/Computable-Numbers)
 
 </details>
 
